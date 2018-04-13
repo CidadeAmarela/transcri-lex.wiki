@@ -12,3 +12,16 @@ Controle em pasta `_originais`:
 
 Controle em pasta usual: basta o arquivo `_sha3-256sum.b58btc.txt`, visto que metadados são parte integrante de do formato *html-lex*.
 
+## Large files
+
+Qualquer git comum pode incorporar *large files* (lfs) com dois comandos:
+
+ 1. git lfs track "*.pdf"
+ 2. git add .gitattributes
+
+Seguidos de commit e push. Mais detalhes em [git-lfs.github](https://git-lfs.github.com).
+
+
+
+
+
