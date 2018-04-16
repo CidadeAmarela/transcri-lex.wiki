@@ -16,10 +16,11 @@ Controle em pasta usual: basta o arquivo `_sha3-256sum.b58btc.txt`, visto que me
 
 Qualquer git comum pode incorporar *large files* (lfs) com dois comandos:
 
- 1. git lfs track "*.pdf"
- 2. git add .gitattributes
+ 1. `git lfs track "*.pdf"`
+ 2. `git add .gitattributes`
+ 3. `git push`  # nem precisa de commit
 
-Seguidos de commit e push. Mais detalhes em [git-lfs.github](https://git-lfs.github.com).
+Mais detalhes em [git-lfs.github](https://git-lfs.github.com).
 
 
 
