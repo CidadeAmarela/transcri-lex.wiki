@@ -1,4 +1,10 @@
 
+## do HTML pro EPUB
+A receita basica é simples, esta em https://stackoverflow.com/a/4404159/287948
+* em PHP parece mais atualizado https://github.com/Grandt/PHPePub
+* https://github.com/setanta/ebookmaker
+* revisar http://www.jedisaber.com/eBooks/Introduction.shtml
+* http://www.jedisaber.com/eBooks/Introduction.shtml
 
 ## sha3-base58
 
